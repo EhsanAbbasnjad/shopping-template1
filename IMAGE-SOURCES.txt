@@ -1,0 +1,25 @@
+ASRV photography used as replaceable demo imagery.
+Original collections:
+https://asrv.com/blogs/lookbooks/summer-22-lookbook
+https://asrv.com/blogs/lookbooks/fall-2022-lookbook
+https://asrv.com/blogs/lookbooks/spring-2023-lookbook
+https://asrv.com/blogs/lookbooks/winter-23-kits-lookbook
+
+product-01.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/ASRV_Summer_22_Lookbook-16.jpg
+product-02.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/ASRV_Fall_22_Lookbook-17.jpg
+product-03.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/Spring_23_Lookbook-40.jpg
+product-04.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/Spring_23_Lookbook-14.jpg
+product-05.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/Spring_23_Lookbook-18.jpg
+product-06.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/Spring_23_Lookbook-55.jpg
+product-07.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/ASRV_Fall_22_Lookbook-7.jpg
+product-08.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/Spring_23_Lookbook-48.jpg
+look-01.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/TrainKit_2_Moonscape.jpg
+look-02.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/TrainKit_1_HeatherGrey.jpg
+look-03.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/RunKit_1_Black.jpg
+look-04.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/RecKit_1_Black.jpg
+about-left.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/ASRV_Summer_22_Lookbook-27.jpg
+about-right.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/ASRV_Summer_22_Lookbook-30.jpg
+training-gear.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/Spring_23_Lookbook-42.jpg
+training-apparel.webp — https://cdn.shopify.com/s/files/1/0297/6293/files/ASRV_Summer_22_Lookbook-24.jpg
+about-center.webp and campaign.webp are individual photo crops from the user-supplied luci sample.mp4.
+look-0N-mask.webp are silhouettes aligned to their respective studio photo.
