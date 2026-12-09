@@ -43,22 +43,19 @@
 .editorial-issue { top: 5%; right: 6%; text-align: right; text-transform: uppercase; font: 400 1.28cqw/.95 var(--stencil); color: #d8dfe0; mix-blend-mode: soft-light; }
 .editorial-caption {
   font-size: clamp(23px, 3.45cqw, 71px); font-weight: 400; line-height: .93; letter-spacing: -.055em;
-  text-transform: uppercase; top: 16.5%; left: 6%; right: 5%; color: #e7ecee; mix-blend-mode: difference;
+  text-transform: uppercase; top: 16.5%; left: 6%; right: 5%; color: #fff;
 }
-.editorial-card--2 .editorial-caption {
-  top: auto;
-  bottom: 19%;
-  color: #fff;
-  mix-blend-mode: normal;
+.editorial-card--2 .editorial-caption { top: auto; bottom: 19%; }
+.editorial-caption {
   filter: drop-shadow(0 1px 2px rgb(0 0 0 / 90%)) drop-shadow(0 2px 6px rgb(0 0 0 / 55%));
 }
-.editorial-card--2 .editorial-caption .heading-line > span {
+.editorial-caption .heading-line > span {
   background: linear-gradient(100deg, #fff 8%, #a6e7ff 92%);
   background-clip: text;
   color: transparent;
 }
 @media (forced-colors: active) {
-  .editorial-card--2 .editorial-caption .heading-line > span { color: CanvasText; }
+  .editorial-caption .heading-line > span { color: CanvasText; }
 }
 .editorial-card--1 .editorial-caption { width: 44%; }
 .editorial-caption .heading-line > span { max-width: 100%; overflow-wrap: anywhere; }
