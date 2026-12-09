@@ -45,6 +45,11 @@ export function Story() {
   );
 }
 
+function EditorialCaption({ lines }) {
+  const caption = useEntrance();
+  return <h3 className="editorial-caption" ref={caption}><HeadingLines lines={lines} /></h3>;
+}
+
 export function Performance({ onOpenCollection }) {
   const section = useEntrance();
   return (
@@ -63,7 +68,7 @@ export function Performance({ onOpenCollection }) {
             aria-label={`${card.link} — ${card.title.join(' ')}`}>
             <img className="editorial-image" src={card.image} alt={card.alt} decoding="async" />
             <span className="editorial-issue">{card.issue}<br />{card.year}</span>
-            <h3 className="editorial-caption"><HeadingLines lines={card.title} /></h3>
+            <EditorialCaption lines={card.title} />
             <span className="editorial-link">{card.link}</span>
           </a>
         ))}

@@ -111,7 +111,16 @@
   }
   [data-entered] :is(.story-photo--1, .story-photo--3, .story-note) { animation: rise-in .7s var(--ease-out) both; }
   [data-entered] .campaign-copy { animation: rise-in .58s .16s var(--ease-out) both; }
-  [data-entered] .performance-heading .heading-line, [data-entered] .editorial-caption .heading-line { animation: type-in .65s .22s var(--ease-out) both; }
+    [data-entered] .performance-heading .heading-line { animation: type-in .65s .22s var(--ease-out) both; }
+  .editorial-caption:not([data-entered]):not(:focus-within) { opacity: 0; }
+  .editorial-card:focus-visible .editorial-caption { opacity: 1; }
+  .editorial-caption[data-entered] .heading-line {
+    animation: type-in .68s var(--line-delay, 0ms) var(--ease-out) both;
+  }
+  .editorial-caption .heading-line:nth-child(2) { --line-delay: 65ms; }
+  .editorial-caption .heading-line:nth-child(3) { --line-delay: 130ms; }
+  .editorial-caption .heading-line:nth-child(4) { --line-delay: 195ms; }
+  .editorial-caption .heading-line:nth-child(5) { --line-delay: 260ms; }
 }
 @media (max-width: 700px), (max-aspect-ratio: 1/1) {
   .story-photo--2 { width: 46%; height: auto; aspect-ratio: 217/297; left: 27%; top: 31%; }
