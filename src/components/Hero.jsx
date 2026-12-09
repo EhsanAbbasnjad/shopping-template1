@@ -86,6 +86,7 @@ export default function Hero({ onOpenCollection, onOpenAccount, onOpenBag, bagCo
           <button className="hero-menu-trigger" type="button" aria-expanded={menuOpen} aria-haspopup="dialog" aria-controls="hero-menu" onClick={() => { menu.current.showModal(); setMenuOpen(true) }}>
             <span className="hero-menu-glyph" aria-hidden="true" />{nav.menu}
           </button>
+          {/* Temporarily hidden: seasonal, accessories, account, and bag.
           <div className="hero-nav-right">
             <nav className="hero-nav-secondary" aria-label={nav.secondary.map(item => item.label).join(', ')}>{navItems(nav.secondary)}</nav>
             <div className="hero-utilities">
@@ -95,6 +96,7 @@ export default function Hero({ onOpenCollection, onOpenAccount, onOpenBag, bagCo
               </button>
             </div>
           </div>
+          */}
         </header>
         <div className="hero-copy">
           <h1 id="hero-title" dir="auto">
@@ -120,8 +122,8 @@ export default function Hero({ onOpenCollection, onOpenAccount, onOpenBag, bagCo
       <dialog ref={menu} className="hero-mobile-menu" id="hero-menu" aria-label={nav.menuLabel} onClose={() => setMenuOpen(false)} onClick={event => { if (event.target === event.currentTarget) menu.current.close() }}>
         <div className="hero-menu-panel">
           <div className="hero-menu-head"><span>{hero.brand}</span><button type="button" onClick={() => menu.current.close()}>{nav.close} ×</button></div>
-          <nav aria-label={nav.menuLabel}>{navItems([...nav.primary, ...nav.secondary])}</nav>
-          <button type="button" className="hero-menu-account" onClick={() => choose(onOpenAccount)}>{nav.account}</button>
+          <nav aria-label={nav.menuLabel}>{navItems(nav.primary)}{/* {navItems(nav.secondary)} */}</nav>
+          {/* <button type="button" className="hero-menu-account" onClick={() => choose(onOpenAccount)}>{nav.account}</button> */}
         </div>
       </dialog>
     </section>
