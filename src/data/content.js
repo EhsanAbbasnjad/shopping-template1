@@ -6,7 +6,7 @@ export const story = {
   bottomNote: 'Performance-driven gear for men—built for summer heat and winter cold.',
   images: [
     { src: 'images/about-left.webp', alt: 'Training layers and running shorts in a warm-toned studio' },
-    { src: 'images/about-center.webp', alt: 'Black technical hood and cap in profile' },
+    { src: 'images/about-center-transparent.png', alt: 'Woman in a black hood and charcoal denim jacket' },
     { src: 'images/about-right.webp', alt: 'Close detail of lightweight training apparel' },
   ],
 };
