@@ -45,13 +45,7 @@
   font-size: clamp(23px, 3.45cqw, 71px); font-weight: 400; line-height: .93; letter-spacing: -.055em;
   text-transform: uppercase; top: 16.5%; left: 6%; right: 5%; color: #e7ecee; mix-blend-mode: difference;
 }
-.editorial-card--2 .editorial-caption {
-  top: auto;
-  bottom: 19%;
-  color: #fff;
-  mix-blend-mode: normal;
-  text-shadow: 0 1px 3px rgb(0 0 0 / 90%), 0 2px 12px rgb(0 0 0 / 65%);
-}
+.editorial-card--2 .editorial-caption { top: auto; bottom: 19%; }
 .editorial-card--1 .editorial-caption { width: 44%; }
 .editorial-caption .heading-line > span { max-width: 100%; overflow-wrap: anywhere; }
 .editorial-link { left: 6%; bottom: 5.5%; padding: 1.05em 1.05em; border: 1px solid currentColor; border-radius: 999px; font-size: clamp(8px, .81cqw, 14px); color: #172020; background: #eef0edbb; text-transform: uppercase; }
