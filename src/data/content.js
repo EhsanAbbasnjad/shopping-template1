@@ -34,8 +34,8 @@ export const campaign = {
   logo: 'VEXO', kicker: 'Level up',
   headline: ['With the latest in', 'workout wear'],
   accentWords: ['workout'],
-  image: 'images/campaign.webp',
-  alt: 'Seasonal training campaign in black and charcoal',
+  image: 'images/campaign-group.png',
+  alt: 'Four models in blue outfits posing together',
   marquee: ['Fresh fits for', 'your next workout'],
 };
 
