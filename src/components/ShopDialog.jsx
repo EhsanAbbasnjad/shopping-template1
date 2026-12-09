@@ -33,7 +33,7 @@ function ProductDetail({ product, onAdd }) {
               </div>
             </fieldset>
           )}
-          <button type="submit" className="shop-primary">{shop.add}<span aria-hidden="true">↗</span></button>
+          <button type="submit" className="shop-primary">{shop.add}</button>
         </form>
       </div>
     </div>
@@ -73,7 +73,7 @@ function Bag({ bag, products, onAdjust, onBrowse }) {
           <div className="bag-total" aria-live="polite"><span>{shop.total}</span><strong>{shop.price(subtotal)}</strong></div>
         </>
       ) : <p className="shop-copy">{shop.emptyBag}</p>}
-      <button className="shop-primary" type="button" onClick={onBrowse}>{shop.browse}<span aria-hidden="true">↗</span></button>
+      <button className="shop-primary" type="button" onClick={onBrowse}>{shop.browse}</button>
     </div>
   );
 }
@@ -108,7 +108,7 @@ function Profile() {
       <label htmlFor="shop-profile-name">{shop.nameLabel}</label>
       <input id="shop-profile-name" name="name" type="text" autoComplete="name" dir="auto"
         maxLength={100} value={name} onChange={event => { setName(event.target.value); setMessage(''); }} required />
-      <button type="submit" className="shop-primary" disabled={!name.trim()}>{shop.saveProfile}<span aria-hidden="true">↗</span></button>
+      <button type="submit" className="shop-primary" disabled={!name.trim()}>{shop.saveProfile}</button>
       {saved && <button type="button" className="shop-text-button" onClick={() => storeName('')}>{shop.removeProfile}</button>}
       <p role="status" className="shop-status">{message}</p>
     </form>
@@ -121,9 +121,9 @@ function BrandPicker({ products, onSelectBrand, onBrowse }) {
     <div className="shop-content">
       <h2 id="shop-dialog-title" tabIndex="-1" dir="auto">{shop.brandTitle}</h2>
       <ul className="shop-brands">
-        <li><button type="button" onClick={onBrowse}>{shop.allBrands}<span aria-hidden="true">↗</span></button></li>
+        <li><button type="button" onClick={onBrowse}>{shop.allBrands}</button></li>
         {brands.map(brand => <li key={brand}><button type="button" onClick={() => onSelectBrand(brand)}>
-          <span dir="auto">{brand}</span><span aria-hidden="true">↗</span>
+          <span dir="auto">{brand}</span>
         </button></li>)}
       </ul>
     </div>

@@ -41,12 +41,10 @@
 .brands-action { display: flex; justify-content: center; padding-top: 6.2cqw; }
 .brands-action button { display: inline-flex; align-items: center; background: transparent; border: 0; padding: 0; }
 .brands-action span { display: grid; place-items: center; height: clamp(28px, 2.65cqw, 52px); color: white; background: #101413; border-radius: 30px; text-transform: uppercase; }
-.brands-action span:first-child { padding-inline: 1.2em; font-size: clamp(9px, .9cqw, 16px); }
-.brands-action span:last-child { aspect-ratio: 1; font-size: clamp(15px, 1.4cqw, 25px); transition: transform .18s var(--ease-out); }
+.brands-action span { padding-inline: 1.2em; font-size: clamp(9px, .9cqw, 16px); }
 @media (hover: hover) and (pointer: fine) {
   .product-open:hover img { transform: scale(1.026); }
   .product-open:hover .product-label { background: #fff; }
-  .brands-action button:hover span:last-child { transform: translateX(3px); }
 }
 @keyframes arrive-sideways { from { opacity: 0; transform: translateX(-6cqw); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: no-preference) {

@@ -50,7 +50,7 @@ export default function Collection({ filter, onClear, onBrands, onProduct, saved
       </div>
       <div className="brands-action">
         <button type="button" onClick={onBrands} aria-label={collection.button}>
-          <span>{collection.button}</span><span aria-hidden="true">↗</span>
+          <span>{collection.button}</span>
         </button>
       </div>
     </section>
