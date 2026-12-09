@@ -5,7 +5,7 @@ export const story = {
   topNote: 'Stay warm, stay fit. Our winter workout wear blends insulation with flexibility to keep you going in the toughest conditions.',
   bottomNote: 'Performance-driven gear for men—built for summer heat and winter cold.',
   images: [
-    { src: 'images/about-left.webp', alt: 'Training layers and running shorts in a warm-toned studio' },
+    { src: 'images/workout-left.png', alt: 'Close-up of a grey hoodie and white numbered trousers' },
     { src: 'images/about-center-transparent.png', alt: 'Woman in a black hood and charcoal denim jacket' },
     { src: 'images/about-right.webp', alt: 'Close detail of lightweight training apparel' },
   ],
