@@ -36,7 +36,7 @@ export function Story() {
       <h2 className="story-word" id="story-title" dir="auto">{story.word}</h2>
       {story.images.map(({ src, alt }, index) => (
         <div className={`story-photo story-photo--${index + 1}`} key={src}>
-          <img src={src} alt={alt} loading="lazy" decoding="async" />
+          <img src={src} alt={alt} decoding="async" />
         </div>
       ))}
       <p className="story-note story-note--top" dir="auto">{story.topNote}</p>
@@ -61,7 +61,7 @@ export function Performance({ onOpenCollection }) {
           <a key={card.image} className={`editorial-card editorial-card--${index + 1}`} href="#collection"
             onClick={(event) => { event.preventDefault(); onOpenCollection(card.category); }}
             aria-label={`${card.link} — ${card.title.join(' ')}`}>
-            <img className="editorial-image" src={card.image} alt={card.alt} loading="lazy" decoding="async" />
+            <img className="editorial-image" src={card.image} alt={card.alt} decoding="async" />
             <span className="editorial-issue">{card.issue}<br />{card.year}</span>
             <h3 className="editorial-caption"><HeadingLines lines={card.title} /></h3>
             <span className="editorial-link">{card.link}</span>
@@ -90,7 +90,7 @@ export function Campaign() {
     <section className="poster-screen campaign screen entrance" id="campaign" ref={section} aria-labelledby="campaign-title">
       <Marquee words={campaign.marquee} variant="campaign" />
       <div className="poster campaign-poster">
-        <img src={campaign.image} alt={campaign.alt} loading="lazy" decoding="async" />
+        <img src={campaign.image} alt={campaign.alt} decoding="async" />
         <div className="campaign-copy">
           <span className="campaign-mark">{campaign.logo}</span>
           <p className="eyebrow">{campaign.kicker}</p>
@@ -144,12 +144,12 @@ export function Lookbook() {
       <div className="poster look-poster">
         {lookbook.looks.map((item, index) => (
           <img key={item.image} className="look-image" data-active={index === active} data-direction={index % 2 ? 'down' : 'up'}
-            src={item.image} alt={index === active ? item.name : ''} loading="lazy" decoding="async" />
+            src={item.image} alt={index === active ? item.name : ''} decoding="async" />
         ))}
         {lookbook.looks.map((item, index) => item.mask && (
           <img key={item.mask} className="look-image look-foreground" aria-hidden="true" alt=""
             data-active={index === active} data-direction={index % 2 ? 'down' : 'up'} src={item.image}
-            style={{ maskImage: `url("${item.mask}")` }} loading="lazy" decoding="async" />
+            style={{ maskImage: `url("${item.mask}")` }} decoding="async" />
         ))}
         <div className="look-metadata">
           <p className="meta-piece meta-piece--name" dir="auto">{look.name}</p>

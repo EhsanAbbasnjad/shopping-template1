@@ -14,7 +14,7 @@ function ProductCard({ product, index, saved, onToggle, onOpen }) {
     <article className="product-card" style={{ '--column': index % 4 }}>
       <button type="button" className="product-open" onClick={() => onOpen(product)}
         aria-label={`View ${product.name}, ${shop.price(product.price)}`}>
-        <img src={product.image} alt={product.alt} loading="lazy" decoding="async" />
+        <img src={product.image} alt={product.alt} decoding="async" />
         <span className="product-label">
           <span><span className="product-name" dir="auto">{product.name}</span><span>{shop.price(product.price)}</span></span>
           <span className="product-chevron" aria-hidden="true">›</span>

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import Hero from './components/Hero';
+import LoadingScreen from './components/LoadingScreen';
 import { Campaign, Lookbook, Performance, Story } from './components/Editorial';
 import Collection from './components/Collection';
 import ShopDialog from './components/ShopDialog';
@@ -20,6 +21,7 @@ function useLocalList(key) {
 
 export default function App() {
   const frame = useRef(null);
+  const [ready, setReady] = useState(false);
   const [panel, setPanel] = useState(null);
   const [filter, setFilter] = useState('');
   const [saved, setSaved] = useLocalList('vexo-saved');
@@ -50,12 +52,13 @@ export default function App() {
 
   return (
     <div className="mat" onWheel={event => {
-      if (event.target === event.currentTarget && !event.ctrlKey) {
+      if (ready && event.target === event.currentTarget && !event.ctrlKey) {
         frame.current.scrollBy(0, event.deltaY * (event.deltaMode === 1 ? 16 : 1));
       }
     }}>
-      <a className="skip-link" href="#collection">Skip to collection</a>
-      <main className="stage" ref={frame} tabIndex={0} aria-label="VEXO collection and lookbook">
+      {!ready && <LoadingScreen frame={frame} onReady={setReady} />}
+      {ready && <a className="skip-link" href="#collection">Skip to collection</a>}
+      <main className="stage" data-loading={!ready} inert={!ready} ref={frame} tabIndex={0} aria-label="VEXO collection and lookbook">
         <Hero onOpenCollection={browse} onOpenBag={() => setPanel({ type: 'bag' })}
           onOpenAccount={() => setPanel({ type: 'account' })} bagCount={bagCount} />
         <Story />
