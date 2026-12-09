@@ -53,7 +53,7 @@
 .poster-screen { display: grid; place-items: center; overflow: hidden; isolation: isolate; }
 .poster { position: relative; border-radius: 2.15cqw; overflow: hidden; background: #636664; }
 .campaign-poster { height: min(80%, 53cqw); aspect-ratio: 290/393; z-index: 2; }
-.campaign-copy { position: absolute; inset: 3.7% 3% auto; text-align: center; color: #eef1ef; text-transform: uppercase; }
+.campaign-copy { position: absolute; inset: 50% 3% auto; translate: 0 -50%; text-align: center; color: #eef1ef; text-shadow: 0 1px 5px rgb(0 0 0 / 65%); text-transform: uppercase; }
 .campaign-mark { font: normal clamp(14px, 1.75cqw, 36px)/1 var(--stencil); }
 .campaign-copy .eyebrow { margin: 4% 0 1.7%; }
 .campaign-copy h2 { font-size: clamp(20px, 2.8cqw, 63px); line-height: .9; font-weight: 400; letter-spacing: -.052em; }
