@@ -6,7 +6,7 @@ export const story = {
   bottomNote: 'Performance-driven gear for men—built for summer heat and winter cold.',
   images: [
     { src: 'images/workout-left.png', alt: 'Close-up of a grey hoodie and white numbered trousers' },
-    { src: 'images/about-center-transparent.png', alt: 'Woman in a black hood and charcoal denim jacket' },
+    { src: 'images/performance-right.png', alt: 'Model in sunglasses and a white patterned hood' },
     { src: 'images/workout-right.png', alt: 'Close-up of a white sweatshirt cuff and black shorts numbered 90' },
   ],
 };
@@ -23,7 +23,7 @@ export const performance = {
       link: 'Top selling gear', category: 'Trending',
     },
     {
-      image: 'images/performance-right.png', alt: 'Model in sunglasses and a white patterned hood',
+      image: 'images/about-center-transparent.png', alt: 'Woman in a black hood and charcoal denim jacket',
       issue: '02/Summer', year: '2025', title: ['Latest', 'styles and', 'innovations', 'in workout', 'gear.'],
       link: 'New arrival', category: 'Seasonal',
     },
