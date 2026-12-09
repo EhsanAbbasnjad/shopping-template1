@@ -7,7 +7,7 @@ export const story = {
   images: [
     { src: 'images/workout-left.png', alt: 'Close-up of a grey hoodie and white numbered trousers' },
     { src: 'images/about-center-transparent.png', alt: 'Woman in a black hood and charcoal denim jacket' },
-    { src: 'images/about-right.webp', alt: 'Close detail of lightweight training apparel' },
+    { src: 'images/workout-right.png', alt: 'Close-up of a white sweatshirt cuff and black shorts numbered 90' },
   ],
 };
 
