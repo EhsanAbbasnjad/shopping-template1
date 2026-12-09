@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { lookbook } from '../data/content';
-import { hero } from '../data/hero';
 
 export default function LoadingScreen({ frame, onReady }) {
   const [progress, setProgress] = useState(0);
@@ -36,7 +35,7 @@ export default function LoadingScreen({ frame, onReady }) {
   return (
     <div className="loading-screen" role="status" aria-label="Loading the collection">
       <div className="loading-frame">
-        <div className="loading-mark" aria-hidden="true">{hero.brand}</div>
+        <div className="loading-mark" aria-hidden="true">lucifer</div>
         <div className="loading-track" aria-hidden="true">
           <div className="loading-fill" style={{ transform: `scaleX(${progress})` }} />
         </div>
