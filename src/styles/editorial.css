@@ -102,16 +102,17 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   @keyframes poster-settle { from { transform: scale(1.32); } to { transform: scale(1); } }
-  [data-entered] .campaign-poster > img { animation: poster-settle 950ms var(--ease-out) both; }
-  .entrance:not([data-entered]) :is(.story-photo, .story-note, .editorial-card, .campaign-copy) { opacity: 0; }
-  [data-entered] .story-photo--2, [data-entered] .editorial-image {
+  .campaign-poster[data-entered] > img { animation: poster-settle 950ms var(--ease-out) both; }
+  :is(.story-photo, .story-note, .editorial-card):not([data-entered]):not(:focus-within),
+  .campaign-poster:not([data-entered]) .campaign-copy { opacity: 0; }
+  .story-photo--2[data-entered], .editorial-card[data-entered] .editorial-image {
     mask-image: linear-gradient(to bottom, black 0 var(--blind-open), transparent var(--blind-open) 100%);
     mask-size: 100% 9.09%; mask-repeat: repeat-y;
     animation: open-blinds .68s var(--ease-out) both;
   }
-  [data-entered] :is(.story-photo--1, .story-photo--3, .story-note) { animation: rise-in .7s var(--ease-out) both; }
-  [data-entered] .campaign-copy { animation: rise-in .58s .16s var(--ease-out) both; }
-    [data-entered] .performance-heading .heading-line { animation: type-in .65s .22s var(--ease-out) both; }
+  :is(.story-photo--1, .story-photo--3, .story-note)[data-entered] { animation: rise-in .7s var(--ease-out) both; }
+  .campaign-poster[data-entered] .campaign-copy { animation: rise-in .58s .16s var(--ease-out) both; }
+  .performance-heading[data-entered] .heading-line { animation: type-in .65s .22s var(--ease-out) both; }
   .editorial-caption:not([data-entered]):not(:focus-within) { opacity: 0; }
   .editorial-card:focus-visible .editorial-caption { opacity: 1; }
   .editorial-caption[data-entered] .heading-line {

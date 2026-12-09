@@ -2,18 +2,18 @@ import { useEffect, useRef, useState } from 'react';
 import { campaign, lookbook, performance, story } from '../data/content';
 import '../styles/editorial.css';
 
-// Keep native scrolling. Each section plays its entrance when it reaches the frame.
+// Reveal each element as it enters the storefront's scroll frame.
 export function useEntrance() {
   const ref = useRef(null);
   useEffect(() => {
     const element = ref.current;
     if (!element || !('IntersectionObserver' in window)) return;
     const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) {
+      if (entry.isIntersecting && entry.intersectionRatio >= 0.1) {
         element.dataset.entered = 'true';
         observer.disconnect();
       }
-    }, { root: element.closest('.stage'), rootMargin: '0px 0px -7% 0px' });
+    }, { root: element.closest('.stage'), threshold: 0.1 });
     observer.observe(element);
     return () => observer.disconnect();
   }, []);
@@ -29,18 +29,27 @@ export function HeadingLines({ lines, accentWords = [] }) {
   ));
 }
 
+function StoryPhoto({ src, alt, index }) {
+  const photo = useEntrance();
+  return <div ref={photo} className={`story-photo story-photo--${index + 1}`}>
+    <img src={src} alt={alt} decoding="async" />
+  </div>;
+}
+
+function StoryNote({ position, children }) {
+  const note = useEntrance();
+  return <p ref={note} className={`story-note story-note--${position}`} dir="auto">{children}</p>;
+}
+
 export function Story() {
-  const section = useEntrance();
   return (
-    <section className="story screen entrance" id="story" ref={section} aria-labelledby="story-title">
+    <section className="story screen" id="story" aria-labelledby="story-title">
       <h2 className="story-word" id="story-title" dir="auto">{story.word}</h2>
       {story.images.map(({ src, alt }, index) => (
-        <div className={`story-photo story-photo--${index + 1}`} key={src}>
-          <img src={src} alt={alt} decoding="async" />
-        </div>
+        <StoryPhoto src={src} alt={alt} index={index} key={src} />
       ))}
-      <p className="story-note story-note--top" dir="auto">{story.topNote}</p>
-      <p className="story-note story-note--bottom" dir="auto">{story.bottomNote}</p>
+      <StoryNote position="top">{story.topNote}</StoryNote>
+      <StoryNote position="bottom">{story.bottomNote}</StoryNote>
     </section>
   );
 }
@@ -50,11 +59,25 @@ function EditorialCaption({ lines }) {
   return <h3 className="editorial-caption" ref={caption}><HeadingLines lines={lines} /></h3>;
 }
 
+function PerformanceCard({ card, index, onOpenCollection }) {
+  const element = useEntrance();
+  return (
+    <a ref={element} className={`editorial-card editorial-card--${index + 1}`} href="#collection"
+      onClick={(event) => { event.preventDefault(); onOpenCollection(card.category); }}
+      aria-label={`${card.link} — ${card.title.join(' ')}`}>
+      <img className="editorial-image" src={card.image} alt={card.alt} decoding="async" />
+      <span className="editorial-issue">{card.issue}<br />{card.year}</span>
+      <EditorialCaption lines={card.title} />
+      <span className="editorial-link">{card.link}</span>
+    </a>
+  );
+}
+
 export function Performance({ onOpenCollection }) {
   const section = useEntrance();
   return (
-    <section className="performance entrance" id="performance" ref={section} aria-labelledby="performance-title">
-      <header className="performance-heading">
+    <section className="performance" id="performance" aria-labelledby="performance-title">
+      <header className="performance-heading" ref={section}>
         <div>
           <p className="eyebrow">{performance.eyebrow}</p>
           <h2 className="display-title" id="performance-title"><HeadingLines lines={performance.title} accentWords={performance.accentWords} /></h2>
@@ -63,14 +86,7 @@ export function Performance({ onOpenCollection }) {
       </header>
       <div className="performance-grid">
         {performance.cards.map((card, index) => (
-          <a key={card.image} className={`editorial-card editorial-card--${index + 1}`} href="#collection"
-            onClick={(event) => { event.preventDefault(); onOpenCollection(card.category); }}
-            aria-label={`${card.link} — ${card.title.join(' ')}`}>
-            <img className="editorial-image" src={card.image} alt={card.alt} decoding="async" />
-            <span className="editorial-issue">{card.issue}<br />{card.year}</span>
-            <EditorialCaption lines={card.title} />
-            <span className="editorial-link">{card.link}</span>
-          </a>
+          <PerformanceCard key={card.image} card={card} index={index} onOpenCollection={onOpenCollection} />
         ))}
       </div>
     </section>
@@ -92,9 +108,9 @@ function Marquee({ words, variant }) {
 export function Campaign() {
   const section = useEntrance();
   return (
-    <section className="poster-screen campaign screen entrance" id="campaign" ref={section} aria-labelledby="campaign-title">
+    <section className="poster-screen campaign screen" id="campaign" aria-labelledby="campaign-title">
       <Marquee words={campaign.marquee} variant="campaign" />
-      <div className="poster campaign-poster">
+      <div className="poster campaign-poster" ref={section}>
         <img src={campaign.image} alt={campaign.alt} decoding="async" />
         <div className="campaign-copy">
           <span className="campaign-mark">{campaign.logo}</span>

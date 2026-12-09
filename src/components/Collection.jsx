@@ -10,8 +10,9 @@ function Heart({ saved }) {
 }
 
 function ProductCard({ product, index, saved, onToggle, onOpen }) {
+  const card = useEntrance();
   return (
-    <article className="product-card" style={{ '--column': index % 4 }}>
+    <article ref={card} className="product-card" style={{ '--column': index % 4 }}>
       <button type="button" className="product-open" onClick={() => onOpen(product)}
         aria-label={`View ${product.name}, ${shop.price(product.price)}`}>
         <img src={product.image} alt={product.alt} decoding="async" />
@@ -35,8 +36,8 @@ export default function Collection({ filter, onClear, onBrands, onProduct, saved
   const section = useEntrance();
   const products = collection.products.filter(product => !filter || product.brand === filter || product.categories.includes(filter));
   return (
-    <section className="collection entrance" id="collection" ref={section} aria-labelledby="collection-title">
-      <header className="collection-heading">
+    <section className="collection" id="collection" aria-labelledby="collection-title">
+      <header className="collection-heading" ref={section}>
         <p className="eyebrow">{filter || collection.eyebrow}</p>
         <h2 className="display-title" id="collection-title" tabIndex="-1"><HeadingLines lines={collection.heading} accentWords={collection.accentWords} /></h2>
         {filter
