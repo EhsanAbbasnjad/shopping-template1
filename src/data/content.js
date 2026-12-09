@@ -18,12 +18,12 @@ export const performance = {
   note: 'Discover the best of our collection, designed to power your workouts all year round.',
   cards: [
     {
-      image: 'images/training-gear.webp', alt: 'Technical outerwear styled with a crossbody bag',
+      image: 'images/performance-left.png', alt: 'Model with braided hair in a charcoal utility jacket',
       issue: '01/Winter', year: '2025', title: ['Top', 'workout', 'gear for', 'peak', 'performance!'],
       link: 'Top selling gear', category: 'Trending',
     },
     {
-      image: 'images/training-apparel.webp', alt: 'A dark training jacket photographed in the studio',
+      image: 'images/performance-right.png', alt: 'Model in sunglasses and a white patterned hood',
       issue: '02/Summer', year: '2025', title: ['Latest', 'styles and', 'innovations', 'in workout', 'gear.'],
       link: 'New arrival', category: 'Seasonal',
     },
