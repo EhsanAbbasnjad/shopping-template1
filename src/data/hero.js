@@ -7,8 +7,8 @@ export const hero = {
   ],
   actions: { shop: 'Shop now', explore: 'Explore all' },
   note: 'Stay cozy without compromising your range of motion. Our women’s winter range is perfect for those chilly outdoor workouts.',
-  portrait: 'images/hero-athlete.webp',
-  portraitAlt: 'Athlete in a black cap, sport sunglasses and an ivory training vest',
+  portrait: 'images/hero-portrait.png',
+  portraitAlt: 'Model with braided hair wearing a white zip-up hoodie',
   faces: ['images/hero-face-1.webp', 'images/hero-face-2.webp', 'images/hero-face-3.webp'],
   film: {
     title: 'Season in motion',

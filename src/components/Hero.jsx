@@ -76,7 +76,7 @@ export default function Hero({ onOpenCollection, onOpenAccount, onOpenBag, bagCo
     <section className="hero-screen" id="home" aria-labelledby="hero-title" data-enter>
       <div className="hero-field">
         <div className="hero-rays" aria-hidden="true" />
-        <img className="hero-athlete" src={hero.portrait} alt={hero.portraitAlt} width="375" height="426" fetchPriority="high" />
+        <img className="hero-athlete" src={hero.portrait} alt={hero.portraitAlt} width="1230" height="1278" fetchPriority="high" />
         <header className="hero-header">
           <div className="hero-notch" aria-hidden="true">
             <svg viewBox="0 0 300 40" preserveAspectRatio="none"><path fill="currentColor" d="M0 0h300c-5 0-8 2-12 6l-28 29c-4 4-7 5-12 5H52c-5 0-8-1-12-5L12 6C8 2 5 0 0 0Z" /></svg>
