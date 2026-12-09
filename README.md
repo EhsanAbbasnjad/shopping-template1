@@ -1,6 +1,6 @@
-# VEXO Motion
+# LUCIFER Motion
 
-بازسازی صفحهٔ ویدیوی مرجع با React و Vite. برای ویرایش، پوشهٔ **Vexo Motion** را در VS Code با **File → Open Folder** باز کن.
+بازسازی صفحهٔ ویدیوی مرجع با React و Vite. برای ویرایش، پوشهٔ پروژه را در VS Code با **File → Open Folder** باز کن.
 
 ## اجرای پروژه
 

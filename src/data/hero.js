@@ -1,6 +1,6 @@
 // Hero copy, navigation and media can be changed here without editing the component.
 export const hero = {
-  brand: 'VEXO',
+  brand: 'LUCIFER',
   title: [
     { text: 'Gear up every season' },
     { text: 'Every ', accent: 'workout!' },

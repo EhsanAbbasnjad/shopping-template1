@@ -1,5 +1,5 @@
 @font-face {
-  font-family: 'Vexo Stencil';
+  font-family: 'Lucifer Stencil';
   src: url('/fonts/stencil.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
@@ -12,7 +12,7 @@
   --muted: #4b5253;
   --ghost: #d3dadc;
   --display: Arial, Helvetica, Tahoma, sans-serif;
-  --stencil: 'Vexo Stencil', var(--display);
+  --stencil: 'Lucifer Stencil', var(--display);
   --stage-w: 89.4vw;
   --stage-h: 90.3vh;
   --stage-h: 90.3dvh;

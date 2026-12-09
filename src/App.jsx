@@ -58,7 +58,7 @@ export default function App() {
     }}>
       {!ready && <LoadingScreen frame={frame} onReady={setReady} />}
       {ready && <a className="skip-link" href="#collection">Skip to collection</a>}
-      <main className="stage" data-loading={!ready} inert={!ready} ref={frame} tabIndex={0} aria-label="VEXO collection and lookbook">
+      <main className="stage" data-loading={!ready} inert={!ready} ref={frame} tabIndex={0} aria-label="LUCIFER collection and lookbook">
         <Hero onOpenCollection={browse} onOpenBag={() => setPanel({ type: 'bag' })}
           onOpenAccount={() => setPanel({ type: 'account' })} bagCount={bagCount} />
         <Story />

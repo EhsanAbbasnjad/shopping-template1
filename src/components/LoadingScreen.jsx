@@ -15,7 +15,7 @@ export default function LoadingScreen({ frame, onReady }) {
         image.src = src;
         return image.decode();
       }),
-      document.fonts.load('400 24px "Vexo Stencil"'),
+      document.fonts.load('400 24px "Lucifer Stencil"'),
     ];
     let settled = 0;
     async function track(asset) {

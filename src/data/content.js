@@ -31,7 +31,7 @@ export const performance = {
 };
 
 export const campaign = {
-  logo: 'VEXO', kicker: 'Level up',
+  logo: 'LUCIFER', kicker: 'Level up',
   headline: ['With the latest in', 'workout wear'],
   accentWords: ['workout'],
   image: 'images/campaign-group.png',
@@ -51,7 +51,7 @@ export const collection = {
       image: 'images/product-01.webp', alt: 'Black training hoodie and clay shorts',
     },
     {
-      id: '02', name: 'Dune Training Set', brand: 'VEXO', price: 116, season: 'Winter',
+      id: '02', name: 'Dune Training Set', brand: 'LUCIFER', price: 116, season: 'Winter',
       categories: ['Men', 'Women', 'Seasonal'],
       image: 'images/product-02.webp', alt: 'Sand-toned warm-up set',
     },
@@ -61,7 +61,7 @@ export const collection = {
       image: 'images/product-03.webp', alt: 'Olive training layers with a crossbody bag',
     },
     {
-      id: '04', name: 'Thermal Flex Set', brand: 'VEXO', price: 116, season: 'Winter',
+      id: '04', name: 'Thermal Flex Set', brand: 'LUCIFER', price: 116, season: 'Winter',
       categories: ['Men', 'Women', 'Seasonal'],
       image: 'images/product-04.webp', alt: 'Pale grey hooded training outfit',
     },
@@ -71,7 +71,7 @@ export const collection = {
       image: 'images/product-05.webp', alt: 'Relaxed black tee and training shorts',
     },
     {
-      id: '06', name: 'Field Camo Set', brand: 'VEXO', price: 124, season: 'Winter',
+      id: '06', name: 'Field Camo Set', brand: 'LUCIFER', price: 124, season: 'Winter',
       categories: ['Men', 'Seasonal'],
       image: 'images/product-06.webp', alt: 'Camouflage training layers',
     },
@@ -81,7 +81,7 @@ export const collection = {
       image: 'images/product-07.webp', alt: 'Sand warm-up and crossbody strap',
     },
     {
-      id: '08', name: 'Shift Utility Bag', brand: 'VEXO', price: 58, season: 'Winter',
+      id: '08', name: 'Shift Utility Bag', brand: 'LUCIFER', price: 58, season: 'Winter',
       categories: ['Men', 'Women', 'Accessories'],
       image: 'images/product-08.webp', alt: 'A black crossbody bag styled over grey training layers',
     },
